@@ -17,8 +17,9 @@ Deze Wiki bevat de volgende onderdelen:
 ### Introductie
 * Wat kan het en wat is er nodig aan hardware: [[Over departure-board|Over departure board]]
 
-### Koploper
+### Windows PC en Koploper
 * [[Inregelen Koploper voor gebruik meldingen]] (vaste routes, logische acties, logging)
+* [[Windows share aanmaken]]
 
 
 ### Raspberry Pi
