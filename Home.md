@@ -11,11 +11,11 @@ Inspiratie voor de koppeling van de Raspberry en Koploper is gehaald uit het pro
 Deze Wiki bevat de volgende onderdelen:
 
 
-### departure-board in gebruik
+### Departure-board in gebruik
 * Departure-board in actie 
 
 ### Benodigdheden
-* Benodigde hardware en uitgangspunten
+* [Benodigde hardware en uitgangspunten]
 
 ### Koploper
 * Inregelen Koploper voor gebruik meldingen (vaste routes, logische acties, logging)
