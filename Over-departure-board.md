@@ -8,6 +8,8 @@ Departure board kan gebruikt worden voor meerdere stations op de baan, voor iede
 ###Bediening
 Via het numerieke deel van het toetsenbord is het vertrektijdenbord te bedienen, zo kan handmatig een trein aan- of afgemeld worden op een station [1-6], kan het volume aangepast worden [+ en -] en kan men schakelen tussen stations [*]. Met de [0] wordt het programma afgesloten waarbij de huidige baansituatie wordt opgeslagen. Als met 1 of meerdere RPi's wordt gewerkt is 1 van de RPi's de _master_. Deze kan op afstand andere RPi's rebooten of uitzetten - het is dan niet nodig om op iedere RPi een toetsenbord aan te sluiten, de RPi's starten automatisch op met departure-board en worden centraal door de _master_ RPi afgesloten. Bij de huidige implementatie wordt gewerkt met een los numeriek toetsenbord op de _master_, een gewoon toetsenbord is bij normaal gebruik (operatie) niet meer nodig.
 
+[[https://github.com/rwmodeltrain/repository/departure-board/master/wiki_images/NumericKeyboard.png|alt=Numeric]]
+
 ###Reclamebord
 Als er geen activiteiten op het station plaatsvinden, dat wil zeggen dat er geen treinen verwacht worden en dat er geen treinen op het station stilstaan, schakelt het vertrektijdenbord over naar een advertentiebord-modus, waarbij zowel JPG's als MPEG 1 bestanden getoond kunnen worden (inclusief audio). 
 
