@@ -15,9 +15,11 @@ Als er geen activiteiten op het station plaatsvinden, dat wil zeggen dat er geen
 Er is een RPi image beschikbaar (2GB) voor gebruik met een Raspberry PI B+, hierbij is alle software voorgeinstalleerd en hoeven alleen de juiste instellingen nog gedaan te worden. Kennis van Linux is dan een pre. Uiteraard is ook een schone installatie te doen, kennis van Linux is dan noodzakelijk. Niet zozeer voor de installatie zelf, hiervoor is ook een stappenplan opgenomen - wel voor als de praktijk net even anders is dan het stappenplan.
 
 ###Benodigdheden
+* Een Windows PC met Koploper, via het netwerk gekoppeld aan de RPi. 
 * Raspberry Pi (een B+ bij gebruik van standaard image) - [Verkrijgbaar bij o.a. SOS Solutions](https://www.sossolutions.nl/raspberry-pi-model-b-plus). Zorg voor een voldoende krachtige voeding van minimaal 2A.
 * Een micro-SD card van minimaal 2GB
 * Een 1,8" mini TFT scherm (160x128px) - [Verkrijgbaar bij o.a. Conrad](https://www.conrad.nl/nl/raspberry-pi-display-module-raspberry-pi-791898.html)
+* Jumper-draadjes (female-female) om het TFT schermpje te verbinden met de RPi. Zorg voor voldoende lengte van de draadjes. [Verkrijgbaar bij o.a. SOS Solutions](https://www.sossolutions.nl/jumper-female-female)
 * Een luidspreker, bij voorkeur met versterker - [Verkrijgbaar bij o.a. Aliexpress](https://nl.aliexpress.com/item/2016-Hot-Selling-Leadsound-Portable-Mini-HIFI-3D-Surround-Speaker-3-5mm-Jack-Mini-Speaker-for/32698389386.html)
 * Netwerkkabel, bij gebruik meerdere RPi's wellicht ook een switch
 * Behuizing voor de Pi, het is handig om een behuizing te kiezen die vast te schroeven is aan de tafel, evt zelf 3D te printen met een ontwerp van [Thingiverse](http://www.thingiverse.com/thing:922740)
