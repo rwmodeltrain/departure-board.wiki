@@ -83,7 +83,7 @@ Er wordt gecontroleerd of de huidige RPi de 'master' is, dat wil zeggen dat deze
 Gebruik CTRL-X en 'y' om het bestand op te slaan en de texteditor af te sluiten.
 
 ###Herstart de Pi
-Om de wijzigingen actief te maken dient de RPi opnieuw opgestart te worden. Zorg dat de Windows machine aan staat en type in de console van de RPi:
+Om de wijzigingen actief te maken dient de RPi opnieuw opgestart te worden. Zorg dat de Windows machine aan staat, sluit de RPi aan met een netwerkkabel en type in de console van de RPi:
 
 `sudo reboot`
 
