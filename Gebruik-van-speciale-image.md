@@ -32,10 +32,10 @@ iface eth0 inet static
 Vervang `192.168.1.25` door een IP nummer dat past binnen de eigen netwerk-range. Pas zo nodig ook de gateway aan, dit is meestal het IP adres van de router. Gebruik CTRL-X en 'y' om het bestand op te slaan en de texteditor af te sluiten.
 
 
-###Aanpassen trains.sh
-Het script in het bestand `trains.sh` wordt uitgevoerd op het moment dat de RPi wordt opgestart. Dit bestand staat in de home directory van de gebruiker 'pi', daar zijn we al mee ingelogd. Er zijn dan ook geen 'sudo' rechten nodig om het bestand aan te passen. Type in de console van de RPi:
+###Aanpassen train.sh
+Het script in het bestand `train.sh` wordt uitgevoerd op het moment dat de RPi wordt opgestart. Dit bestand staat in de home directory van de gebruiker 'pi', daar zijn we al mee ingelogd. Er zijn dan ook geen 'sudo' rechten nodig om het bestand aan te passen. Type in de console van de RPi:
 
-`nano trains.sh`
+`nano train.sh`
 
 Het bestand bevat de volgende regels:
 
