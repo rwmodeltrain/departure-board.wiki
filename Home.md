@@ -18,26 +18,27 @@ Deze Wiki bevat de volgende onderdelen:
 * Wat kan het en wat is er nodig aan hardware: [[Over departure-board|Over departure board]]
 
 ### Koploper
-* Inregelen Koploper voor gebruik meldingen (vaste routes, logische acties, logging)
+* [[Inregelen Koploper voor gebruik meldingen]] (vaste routes, logische acties, logging)
 
 
 ### Raspberry Pi
-* Gebruik van speciale image (voor RPi B+)
-* Installatie Raspbian + pygame
-* Koppeling maken met PC voor uitlezen Koploper
-* Installatie van programma en mediabestanden
-* Aanpassen van ini bestanden voor eigen baan/omgeving
-* Gebruik van meerdere Pi’s voor meerdere stations
+* [[Gebruik van speciale image]] (voor RPi B+)
+* [[Installatie Raspbian + pygame]]
+* [[Koppeling maken met PC voor uitlezen Koploper]]
+* [[Installatie van programma en mediabestanden]]
+* [[Aanpassen van ini bestanden voor eigen baan/omgeving]]
+* [[Gebruik van meerdere Pi’s voor meerdere stations]]
 
 
 ### Media
-* Maken van de audiobestanden (aankondigingen)
-* Maken van de MPG bestanden, passend op TFT scherm
+* [[Gebruik van JPG bestand voor reclames]]
+* [[Gebruik van de audiobestanden]] (voor aankondigingen)
+* [[Gebruik van MPG bestanden]] (voor reclames)
 
 
 **TFT Scherm**
-* Behuizing voor TFT scherm (N-spoor)
-* Aanpassing TFT scherm voor gebruik in behuizing
-* Aansluiten TFT scherm op RPi
+* [[Behuizing voor TFT scherm]] (N-spoor)
+* [[Aanpassing TFT scherm voor gebruik in behuizing]]
+* [[Aansluiten TFT scherm op RPi]]
 
 
