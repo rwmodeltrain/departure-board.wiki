@@ -78,7 +78,7 @@ else
 sudo -u pi python 1.py
 fi
 ```
-Er wordt gecontroleerd of de huidige RPi de 'master' is, dat wil zeggen dat deze RPi rechten heeft om de huidige baansituatie op te slaan en de andere RPi's mag rebooten/afsluiten. Als het bestand master.txt aanwezig is, wordt de Python code gestart als sudo (administrator), dit is nodig om de baansituatie op de Windows share weg te schrijven. De baansituatie wordt op de share weggeschreven, want alle RPi's maken gebruik van deze informatie. Als de huidige RPi geen master is dan dient het `master.txt` bestand verwijderd te worden, dit kan via de console of via een programma als filezilla. Op deze pagina staat hierover meer informatie.
+Er wordt gecontroleerd of de huidige RPi de 'master' is, dat wil zeggen dat deze RPi rechten heeft om de huidige baansituatie op te slaan en de andere RPi's mag rebooten/afsluiten. Als het bestand master.txt aanwezig is, wordt de Python code gestart als sudo (administrator), dit is nodig om de baansituatie op de Windows share weg te schrijven. De baansituatie wordt op de share weggeschreven, want alle RPi's maken gebruik van deze informatie. Als de huidige RPi geen master is dan dient het `master.txt` bestand verwijderd te worden, dit kan via de console of via een programma als filezilla. Op deze pagina staat hierover meer informatie. Als de RPi geen _master_ is wordt de baansituatie bij afsluiten niet opgeslagen. Alleen de _master_ RPi kan dit.
 
 Gebruik CTRL-X en 'y' om het bestand op te slaan en de texteditor af te sluiten.
 
@@ -88,6 +88,5 @@ Om de wijzigingen actief te maken dient de RPi opnieuw opgestart te worden. Zorg
 `sudo reboot`
 
 De RPi start opnieuw op, zal overschakelen naar het TFT scherm (als aangegeven), zal het volume op 96% zetten, koppelt de RPi met de share op de Windows machine en start vervolgens departure-board op. Bij het opstarten is ook een treinhoorn te horen, zodat duidelijk is dat het geluid werkt. Afsluiten van departure-board kan via de `0` op het numerieke toetsenbord, vervolgens wordt gevraagd wat te doen met de andere RPi's (kies `0` en druk `enter`) en of de applicatie moet worden afgesloten (kies `1` en druk `enter`).
-
 
 
