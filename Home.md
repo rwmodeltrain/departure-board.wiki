@@ -1,0 +1,10 @@
+Welcome to the departure-board wiki-pages! This wiki is written in Dutch, if you are interested in an English version, please let me know.
+
+Richard
+
+***
+
+Welkom bij de Wiki-pagina's van departure-board. Departure-board is een oplossing van hardware en software, bedoeld om een vertrektijdenbord te gebruiken bij een modelspoorbaan. Het werkt in combinatie met een Raspberry Pi, een mini TFT scherm (160x128 pixels) aangesloten op de GPIO poort en [Koploper](http://members.ziggo.nl/pahasoft/) van Paul Haagsma. Departure-board is geschreven voor Python 2.7, de laatste versie van de code is hier op GitHub te vinden. 
+
+Inspiratie voor de koppeling van de Raspberry en Koploper is gehaald uit het programma 'Omroeper', waarbij een logbestand gebruikt wordt om data uit koploper te lezen. Dank daarvoor!
+
