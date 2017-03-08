@@ -5,7 +5,7 @@ Download eerst alle bestanden van Github en plaats ze lokaal op de Windows machi
 ###Installatie bestanden op Raspberry
 Kopieer alle bestanden uit de map `pipath` naar de home directory van de pi gebruiker. Dit zijn de volgende bestanden en directories:
 
-'''
+```
 adfiles (directory)
 audiofiles (directory)
 logofiles (directory)
@@ -15,7 +15,7 @@ appinit.ini
 departure-board.ini
 master.txt
 train.sh
-'''
+```
 
 Dit kan met behulp van een programma waarmee via FTP bestanden kunnen worden overgebracht. Een goede oplossing hiervoor is [Filezilla](https://filezilla-project.org/download.php). Er wordt hier geen uitgebreide beschrijving gemaakt voor het gebruik van FileZilla, zie hiervoor de handleidingen van FileZilla zelf. Maak contact met de RPi met de juist gebruikersnaam en wachtwoord, standaard is dat `pi` en `raspberry`. Navigeer naar de map `/home/pi`/ en kopieer alle bestanden uit de `/pipath/` map op de Windows machine naar de `/home/pi/` map op de RPi. 
 
