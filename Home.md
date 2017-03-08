@@ -16,6 +16,7 @@ Deze Wiki bevat de volgende onderdelen:
 
 ### Introductie
 * Wat kan het en wat is er nodig aan hardware: [[Over departure-board|Over departure board]]
+* [[De technische oplossing]]
 
 ### Windows PC en Koploper
 * [[Inregelen Koploper voor gebruik meldingen]] (vaste routes, logische acties, logging)
