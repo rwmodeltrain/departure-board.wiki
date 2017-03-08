@@ -24,8 +24,8 @@ Deze Wiki bevat de volgende onderdelen:
 ### Raspberry Pi
 * [[Gebruik van speciale image]] (voor RPi B+)
 * [[Installatie Raspbian + pygame]]
-* [[Koppeling maken met PC voor uitlezen Koploper]]
 * [[Installatie van programma en mediabestanden]]
+* [[Koppeling maken met PC voor uitlezen Koploper]]
 * [[Aanpassen van ini bestanden voor eigen baan/omgeving]]
 * [[Gebruik van meerdere Pi’s voor meerdere stations]]
 
@@ -40,5 +40,4 @@ Deze Wiki bevat de volgende onderdelen:
 * [[Behuizing voor TFT scherm]] (N-spoor)
 * [[Aanpassing TFT scherm voor gebruik in behuizing]]
 * [[Aansluiten TFT scherm op RPi]]
-
 
