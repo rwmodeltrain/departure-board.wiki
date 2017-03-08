@@ -12,7 +12,7 @@ Via het numerieke deel van het toetsenbord is het vertrektijdenbord te bedienen,
 Als er geen activiteiten op het station plaatsvinden, dat wil zeggen dat er geen treinen verwacht worden en dat er geen treinen op het station stilstaan, schakelt het vertrektijdenbord over naar een advertentiebord-modus, waarbij zowel JPG's als MPEG 1 bestanden getoond kunnen worden (inclusief audio). 
 
 ###Standaard image
-Er is een RPi image beschikbaar (2GB) voor gebruik met een Raspberry PI B+, hierbij is alle software voorgeinstalleerd en hoeven alleen de juiste instellingen nog gedaan te worden. Uiteraard is ook een schone installatie te doen, kennis van Linux en Python is dan een pre. Hiervoor is ook een stappenplan opgenomen.
+Er is een RPi image beschikbaar (2GB) voor gebruik met een Raspberry PI B+, hierbij is alle software voorgeinstalleerd en hoeven alleen de juiste instellingen nog gedaan te worden. Kennis van Linux is dan een pre. Uiteraard is ook een schone installatie te doen, kennis van Linux is dan noodzakelijk. Niet zozeer voor de installatie zelf, hiervoor is ook een stappenplan opgenomen - wel voor als de praktijk net even anders is dan het stappenplan.
 
 ###Benodigdheden
 * Raspberry Pi (een B+ bij gebruik van standaard image) - [Verkrijgbaar bij o.a. SOS Solutions](https://www.sossolutions.nl/raspberry-pi-model-b-plus). Zorg voor een voldoende krachtige voeding van minimaal 2A.
