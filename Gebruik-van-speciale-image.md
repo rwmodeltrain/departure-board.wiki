@@ -1,6 +1,6 @@
 # Image voor Raspberry B+
 
-Er is een 'disk-image' beschikbaar met de complete installatie van departure-board, waarbij de instellingen van de Epinal baan zijn opgenomen. Er zijn nog een paar aanpassingen nodig om de image ook op het thuis-netwerk te laten functioneren, zo heeft iedere RPi een eigen IP nummer nodig dat past binnen het netwerk en moet worden aangegeven waar de gedeelde map op de Windows machine staat.
+Er is een 'disk-image' beschikbaar met de complete installatie van departure-board, waarbij de instellingen van de Epinal baan zijn opgenomen. Er zijn nog een paar aanpassingen nodig om de image ook op het thuis-netwerk te laten functioneren, zo heeft iedere RPi een eigen IP nummer nodig dat past binnen het netwerk en moet worden aangegeven waar de gedeelde map op de Windows machine staat. Ook de ini-files moeten worden aangepast met informatie over de eigen baan, dat is elders beschreven.
 
 ###Downloaden van image en wegschrijven naar Micro SD kaart
 Het imagebestand is hier te vinden:
@@ -88,7 +88,6 @@ Om de wijzigingen actief te maken dient de RPi opnieuw opgestart te worden. Zorg
 `sudo reboot`
 
 De RPi start opnieuw op, zal overschakelen naar het TFT scherm (als aangegeven), zal het volume op 96% zetten, koppelt de RPi met de share op de Windows machine en start vervolgens departure-board op. Bij het opstarten is ook een treinhoorn te horen, zodat duidelijk is dat het geluid werkt. Afsluiten van departure-board kan via de `0` op het numerieke toetsenbord, vervolgens wordt gevraagd wat te doen met de andere RPi's (kies `0` en druk `enter`) en of de applicatie moet worden afgesloten (kies `1` en druk `enter`).
-
 
 
 
