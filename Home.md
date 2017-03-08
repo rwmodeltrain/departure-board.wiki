@@ -15,7 +15,7 @@ Deze Wiki bevat de volgende onderdelen:
 * Departure-board in actie 
 
 ### Benodigdheden
-* [Benodigde hardware en uitgangspunten]
+* Benodigde hardware en uitgangspunten
 
 ### Koploper
 * Inregelen Koploper voor gebruik meldingen (vaste routes, logische acties, logging)
