@@ -10,27 +10,34 @@ Inspiratie voor de koppeling van de Raspberry en Koploper is gehaald uit het pro
 
 Deze Wiki bevat de volgende onderdelen:
 
-**Benodigdheden**
-Benodigde hardware en uitgangspunten
 
-**Koploper**
-Inregelen Koploper voor gebruik meldingen (vaste routes, logische acties, logging)
+### departure-board in gebruik
+* Departure-board in actie 
 
-**Raspberry Pi**
-Gebruik van speciale image (voor RPi B+)
-Installatie Raspbian + pygame
-Koppeling maken met PC voor uitlezen Koploper
-Installatie van programma en mediabestanden
-Aanpassen van ini bestanden voor eigen baan/omgeving
-Gebruik van meerdere Pi’s voor meerdere stations
+### Benodigdheden
+* Benodigde hardware en uitgangspunten
 
-**Media**
-Maken van de audiobestanden (aankondigingen)
-Maken van de MPG bestanden, passend op TFT scherm
+### Koploper
+* Inregelen Koploper voor gebruik meldingen (vaste routes, logische acties, logging)
+
+
+### Raspberry Pi
+* Gebruik van speciale image (voor RPi B+)
+* Installatie Raspbian + pygame
+* Koppeling maken met PC voor uitlezen Koploper
+* Installatie van programma en mediabestanden
+* Aanpassen van ini bestanden voor eigen baan/omgeving
+* Gebruik van meerdere Pi’s voor meerdere stations
+
+
+### Media
+* Maken van de audiobestanden (aankondigingen)
+* Maken van de MPG bestanden, passend op TFT scherm
+
 
 **TFT Scherm**
-Behuizing voor TFT scherm (N-spoor)
-Aanpassing TFT scherm voor gebruik in behuizing
-Aansluiten TFT scherm op RPi
+* Behuizing voor TFT scherm (N-spoor)
+* Aanpassing TFT scherm voor gebruik in behuizing
+* Aansluiten TFT scherm op RPi
 
 
