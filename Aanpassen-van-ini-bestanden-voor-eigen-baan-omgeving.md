@@ -5,7 +5,7 @@ Departure-board maakt gebruik van INI-bestanden om baan- en applicatieinformatie
 ![](https://raw.githubusercontent.com/rwmodeltrain/departure-board/master/wiki_images/departure-board_Technical.png)
 
 * Lokatie 2: INI bestanden met de baaninformatie 
-* Lokatie 4: INI bestanden met informatie om de applicatie goed te laten draaien 
+* Lokatie 4: INI bestanden met informatie om de applicatie goed te laten functioneren 
 
 ## Lokatie 2: INI bestanden met baaninformatie (op PC)
 Altijd aanwezig: 
