@@ -1,6 +1,6 @@
 # Technische oplossing
 
-Koploper draait op de Windows PC en schrijft continue (iedere seconde) informatie weg in een logfile in een lokale directory, deze directory is lees- en schrijfbaar voor de RPi (via een Windows Share). De RPi scant dit logbestand voortdurend op wijzigingen. Als de wijzigingen interessant zijn voor departure-board, zal de software een actie uitvoeren.
+Koploper draait op de Windows PC en schrijft continue (iedere seconde) via zogenaamde speciale acties informatie weg in een logfile in een lokale directory, deze directory is lees- en schrijfbaar voor de RPi (via een Windows Share). De RPi scant dit logbestand voortdurend op wijzigingen. Als de wijzigingen interessant zijn voor departure-board, zal de software een actie uitvoeren. Een wijziging is interessant als de laatste 16 tekens van het bericht beginnen met 'msg'. Voor meer informatie hierover, zie ....
 
 ### Bestandslocaties en rechten
 ![](https://raw.githubusercontent.com/rwmodeltrain/departure-board/master/wiki_images/departure-board_Technical.png)
