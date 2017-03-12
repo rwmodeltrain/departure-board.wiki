@@ -15,7 +15,7 @@ Deze Wiki bevat de volgende onderdelen:
 * Departure-board in actie 
 
 ### Introductie
-* Wat kan het en wat is er nodig aan hardware: [[Over departure-board|Over departure board]]
+* [[Over departure-board|Over departure board]]: Wat kan het en wat is er nodig aan hardware
 * [[De technische oplossing]]
 
 ### Windows PC en Koploper
@@ -42,4 +42,3 @@ Deze Wiki bevat de volgende onderdelen:
 * [[Behuizing voor TFT scherm]] (N-spoor)
 * [[Aanpassing TFT scherm voor gebruik in behuizing]]
 * [[Aansluiten TFT scherm op RPi]]
-
