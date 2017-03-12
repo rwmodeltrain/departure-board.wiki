@@ -24,8 +24,8 @@ Deze Wiki bevat de volgende onderdelen:
 
 
 ### Raspberry Pi
-* [[Gebruik van speciale image]] (voor RPi B+)
-* [[Schone installatie]]: Installatie Raspbian + pygame
+* Optie 1:[[Gebruik van speciale image]] (voor RPi B+)
+* Optie 2:[[Schone installatie]] - Installatie Raspbian + pygame
 * [[Installatie van programma en mediabestanden]]
 * [[Koppeling maken met PC voor uitlezen Koploper]]
 * [[Aanpassen van ini bestanden voor eigen baan/omgeving]]
