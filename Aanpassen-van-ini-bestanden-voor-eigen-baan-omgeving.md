@@ -67,7 +67,7 @@ logoxpos: 11
 ```
 Ieder treintype krijgt zijn eigen blokje, net als bij de stations. Het blokje begint met `[TrainTypex]`, waarin x het volgnummer is.
 * `id`: Een uniek nummer voor het treintype
-* `type`: Een benaming voor het treintype
+* `type`: Een code voor het treintype, wordt naar gerefereerd in `Station.ini`.
 * `logofile`: Het logo-bestand dat gebruikt wordt op het scherm. Dit is een heel klein bestand, veelal in PNG formaat zodat de achtergrond transparant blijft. De grootte van de gebruikte logo's op de Epinal-baan is ongeveer 19x9 pixels. Een hoogte groter dan 9 pixels zorgt voor verstoring. Het logbestand moet worden geplaatst in de map met logo's op de RPi (logopath).
 * `logoxpos`: Het logo moet gepositioneerd worden op de x-as van het scherm, per logo kan het nodig zijn dat een kleine aanpassing nodig is. Begin met een waarde van 7 en kijk of het logo naar links of naar rechts moet.
 
@@ -105,6 +105,58 @@ Ieder station heeft zijn eigen INI bestand, de naam van het bestand is gelijk aa
 [Train]
 [Ad]
 ```
+Hieronder een uitwerking van de verschillende blokken:
+
+**Blok 1: `[General]`**
+```
+[General]
+traincount: 3
+adcount: 7
+activestation: Epinal
+```
+`traincount`: Het aantal treinen dat binnen kan komen op het station, het maakt niet uit op welk spoor
+`adcount`: Het aantal advertenties dat op het vertrektijdenbord getoond wordt
+`active station`: Is waarschijnlijk overbodig (_needs revision_)
+
+**Blok 2: `[Train]`**
+Iedere trein krijgt zijn eigen volgnummer in de naam van het blok. In het voorbeeld hieronder gaat het om `[Train1]`:
+
+```
+[Train1]
+inid = 1
+id = 3
+da = D
+type = TER
+destination = Freize TER
+rail = -
+position = 6
+status = On the way
+```
+* `inid`: Is een ID gelijk aan het volgnummer. Tijdens het ontwikkelen van departure-board bleek een uniek nummer nodig te zijn anders dan het id. Als bij `inid` hetzelfde nummer wordt opgenomen als bij het volgnummer van het blokje, komt het goed
+* `id`: Een uniek ID van de trein, wordt door alle stations gebruikt. Heeft een voorgeschiedenis, kan wellicht anders (_needs revision_)
+* `da`: is altijd 'D' voor Departure (vertrek) (_needs revision_)
+* `type`: Treintype, zoals opgenomen in `type` onder `[Traintype]` in het bestand `Trackinfo.ini`
+* `destination`: Bestemming van de trein zoals aangegeven moet worden op het vertrektijdenbord
+* `rail`: Is een '-' als de trein onderweg is, is het spoornummer als de trein daar stil staat. Het is raadzaam te beginnen met lege sporen, dus met een '-'. Bij het afsluiten van `departure-board` wordt deze regel bijgewerkt met de actuele stationsinformatie.
+* `position`: Positie van de trein op het scherm. Positie 6 is regelnummer 6. Er kan slechts één trein op een regelnummer worden geplaatst. Bij het afsluiten van `departure-board` wordt deze regel bijgewerkt met de actuele stationsinformatie.
+* `status`: Is 'On the way' of 'Incoming'. Bij de start met een lege sporen is dit 'On the way'. Bij het afsluiten van `departure-board` wordt deze regel bijgewerkt met de actuele stationsinformatie.
+
+**Blok 2: `[Ad]`**
+Op het vertrektijdenbord worden, wanneer er geen treinactiviteit is, advertenties weergegeven. In deze blokjes zijn de advertenties opgenomen. Iedere advertentie krijgt zijn eigen volgnummer in de naam van het blok. In het voorbeeld hieronder gaat het om `[Ad1]:
+```
+[Ad1]
+id = 1
+type = JPG
+position = 1
+active = False
+filename = pepsi.jpg
+```
+* `id`: Een uniek nummer voor de advertentie (voor dit station).
+* `type`: is `JPG` of `MP4`. Het gaat om de onderverdeling tussen plaatjes (JPG of PNG) en videobestanden (MPG). Tijdens het ontwikkelen bleek dat MP4 bestanden niet door `departure-board` kunnen worden afgespeeld en dat de video's moesten worden omgezet naar MPEG1 formaat. Zie daarvoor elders in de wiki. Uit historie is het nog steeds MP4 als type (_needs revision_)
+* `position`: De positie in de 'afspeellijst'. 
+* `active`: is `True` of `False`, er is maar 1 advertentie op het station tegelijk `True`.
+* `filename`: Bestandsnaam van de reclame, bij type JPG kan dit een JPG of PNG bestand zijn, bij type MP4 moet het een MPG bestand zijn.
+
 
 
 ## Lokatie 4: INI-Bestanden met applicatie-informatie (op RPi)
