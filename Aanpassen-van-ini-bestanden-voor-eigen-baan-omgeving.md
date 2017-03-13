@@ -1,4 +1,4 @@
-# Applicatie- en INI-Bestanden
+# INI-Bestanden
 
 Departure-board maakt gebruik van INI-bestanden om baan- en applicatieinformatie uit te lezen en op te slaan. De Baaninformatie bestaat uit stations- trein en advertentie informatie. De applicatieinformatie bestaat o.a. uit de lokaties van de verschillende directories. De bestanden bevinden zich in de directories 2 en 4 (zie onderstaande figuur).
 
@@ -23,11 +23,22 @@ De opbouw van deze bestanden is steeds hetzelfde, in deze wiki wordt in het alge
 ###`Station.ini`
 
 
-## Lokatie 4: Bestanden met applicatie-informatie (op RPi)
+## Lokatie 4: INI-Bestanden met applicatie-informatie (op RPi)
 
-###`train.sh`
-`Train.sh` is een zogenaamd Bash script dat wordt uitgevoerd bij het opstarten van de RPi. 
+De lokatie van de Windows share is opgenomen in `train.sh`, hierin wordt een virtuele koppeling gemaakt naar de Koploper PC. Op de pagina voor het installeren/aanpassen van de RPi is dit reeds besproken. Voor departure-board is deze share na opstarten bekend als `/mnt/koploper/`.
 
 ###`appinit.ini`
+
+Dit bestand ziet er in aanvang als volgt uit:
+
+```
+[General]
+apppath = /mnt/koploper/Koploper/appfiles/
+appname = departure-board.py
+```
+* `apppath`: Lokatie waar departure-board.py te vinden is. Als de Windows-share de naam Koploper heeft hoeft hier niets aan veranderd te worden. Heet de share anders, pas de regel dan aan.
+* `appname`: Naam van het hoofdscript, nl departure-board. Deze zal niet snel wijzigen. Dit script staat in de directory zoals aangegeven bij `apppath`.
+
+
 
 ###`departure-board.ini`
