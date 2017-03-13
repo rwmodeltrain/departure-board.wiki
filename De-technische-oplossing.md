@@ -5,6 +5,8 @@ Koploper draait op de Windows PC en schrijft continue (iedere seconde) via zogen
 ### Bestandslocaties en rechten
 ![](https://raw.githubusercontent.com/rwmodeltrain/departure-board/master/wiki_images/departure-board_Technical.png)
 
+Departure-board maakt gebruik van bovenstaande directories, de namen van de directories zijn variabel en zijn opgenomen in een INI-bestand. Zie daarvoor ....
+
 1. Directory waar Koploper het logbestand wegschrijft. De RPi heeft leesrechten op deze directory en controleert het laatste logbestand continue op wijzigingen.
 2. Directory waar de informatie over de modelbaan is opgenomen, denk aan stations, treinen en advertenties. De informatie is opgeslagen in INI-bestanden, waar de RPi uit leest. Bij het afsluiten van departure-board schrijft de 'master' RPi ook de laatste treininformatie (welke trein staat waar) op in één van de INI-bestanden.
 3. Directory waar de laatste versie van departure-board.py staat. De RPi start het Python script vanaf hier. Er is bewust gekozen om het script niet lokaal op de RPi te plaatsen omdat het onderhouden van het script eenvoudiger is wanneer het centraal is opgeslagen - zeker bij gebruik van meerdere RPi's.
