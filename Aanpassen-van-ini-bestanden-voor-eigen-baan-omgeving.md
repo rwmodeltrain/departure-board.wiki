@@ -42,3 +42,15 @@ appname = departure-board.py
 
 
 ###`departure-board.ini`
+
+```
+[General]
+inipath: /mnt/koploper/Koploper/inifiles/
+adpath: adfiles/
+audiopath: audiofiles/
+logopath: logofiles/
+currentstation: Epinal
+msgvolume: 5
+usetft: True
+shutdownall: False
+```
