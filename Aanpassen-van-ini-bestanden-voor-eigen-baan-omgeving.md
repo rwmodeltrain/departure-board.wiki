@@ -39,10 +39,11 @@ traintypecount: 4
 ```
 
 * `stationcount`: Het aantal stations in gebruik
-* `traintypecount`: Het aantal verschillende soorten treinen, onderscheid wordt gemaakt vanwege het gebruik van verschillende logo's. In het geval van de Epinal-baan gaat het om het TGV logo en het TER logo.
 * `routeinfocount`: Het aantal verschillende berichten dat verwerkt moet worden door `departure-board`
+* `traintypecount`: Het aantal verschillende soorten treinen, onderscheid wordt gemaakt vanwege het gebruik van verschillende logo's. In het geval van de Epinal-baan gaat het om het TGV logo en het TER logo.
 
 **Blok 2: `[Station]`**
+
 Blok 2 bevat de namen van de stations:
 ```
 [Station1]
@@ -57,6 +58,7 @@ Ieder station heeft een volgnummer en een ID. Deze zijn meestal gelijk. Ieder st
 
 
 **Blok 3: `[TrainType]`**
+
 Blok 3 bevat informatie over de verschillende treintypes, voor het gebruik van verschillende logo's:
 ```
 [TrainType1]
@@ -73,6 +75,7 @@ Ieder treintype krijgt zijn eigen blokje, net als bij de stations. Het blokje be
 
 
 **Blok 4: `[Routeinfo]`**
+
 In dit blok is de routeinformatie over de baan opgenomen. Ieder bericht van Koploper dat door `departure-board` moet worden geïnterpreteerd, is hier gedefinieerd. We maken onderscheid in berichten die zijn bedoeld voor treinen die arriveren en treinen die vertrekken. Een voorbeeld van een blokje voor een aankomstbericht:
 
 ```
@@ -99,7 +102,7 @@ Ieder Routeinfoblokje heeft zijn eigen volgnummer, in dit geval `[Routeinfo5]`. 
 
 
 ###`Station.ini`
-Ieder station heeft zijn eigen INI bestand, de naam van het bestand is gelijk aan de naam van het station zoals opgenomen in `Trackinfo.ini`. De voorbeelden hieronder komen uit het bestand `Epinal.ini'. Het bestand bestaat uit 3 blokken:
+Ieder station heeft zijn eigen INI bestand, de naam van het bestand is gelijk aan de naam van het station zoals opgenomen in `Trackinfo.ini`. De voorbeelden hieronder komen uit het bestand `Epinal.ini`. Het bestand bestaat uit 3 blokken:
 ```
 [General]
 [Train]
@@ -119,6 +122,7 @@ activestation: Epinal
 * `active station`: Is waarschijnlijk overbodig (_needs revision_)
 
 **Blok 2: `[Train]`**
+
 Iedere trein krijgt zijn eigen volgnummer in de naam van het blok. In het voorbeeld hieronder gaat het om `[Train1]`:
 
 ```
@@ -133,7 +137,7 @@ position = 6
 status = On the way
 ```
 * `inid`: Is een ID gelijk aan het volgnummer. Tijdens het ontwikkelen van departure-board bleek een uniek nummer nodig te zijn anders dan het id. Als bij `inid` hetzelfde nummer wordt opgenomen als bij het volgnummer van het blokje, komt het goed
-* `id`: Een uniek ID van de trein, wordt door _alle_ stations gebruikt.(_needs revision_)
+* `id`: Een uniek ID van de trein, wordt door _alle_ stations gebruikt. (_needs revision_)
 * `da`: is altijd 'D' voor Departure (vertrek) (_needs revision_)
 * `type`: Treintype, zoals opgenomen in `type` onder `[Traintype]` in het bestand `Trackinfo.ini`
 * `destination`: Bestemming van de trein zoals aangegeven moet worden op het vertrektijdenbord
@@ -141,8 +145,9 @@ status = On the way
 * `position`: Positie van de trein op het scherm. Positie 6 is regelnummer 6. Er kan slechts één trein op een regelnummer worden geplaatst. Bij het afsluiten van `departure-board` wordt deze regel bijgewerkt met de actuele stationsinformatie.
 * `status`: Is 'On the way' of 'Incoming'. Bij de start met een lege sporen is dit 'On the way'. Bij het afsluiten van `departure-board` wordt deze regel bijgewerkt met de actuele stationsinformatie.
 
-**Blok 2: `[Ad]`**
-Op het vertrektijdenbord worden, wanneer er geen treinactiviteit is, advertenties weergegeven. In deze blokjes zijn de advertenties opgenomen. Iedere advertentie krijgt zijn eigen volgnummer in de naam van het blok. In het voorbeeld hieronder gaat het om `[Ad1]:
+**Blok 3: `[Ad]`**
+
+Op het vertrektijdenbord worden, wanneer er geen treinactiviteit is, advertenties weergegeven. In deze blokjes zijn de advertenties opgenomen. Iedere advertentie krijgt zijn eigen volgnummer in de naam van het blok. In het voorbeeld hieronder gaat het om `[Ad1]`:
 ```
 [Ad1]
 id = 1
