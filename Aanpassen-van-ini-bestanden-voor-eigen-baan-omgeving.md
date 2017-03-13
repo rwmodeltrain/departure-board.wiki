@@ -123,7 +123,7 @@ activestation: Epinal
 
 **Blok 2: `[Train]`**
 
-Iedere trein krijgt zijn eigen volgnummer in de naam van het blok. In het voorbeeld hieronder gaat het om `[Train1]`:
+Iedere trein krijgt zijn eigen volgnummer in de naam van het blok. In het voorbeeld hieronder gaat het om `[Train1]`. Het `[Train]` blokje bevat de informatie die op het vertrektijdenbord getoond wordt.
 
 ```
 [Train1]
