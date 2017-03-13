@@ -3,7 +3,7 @@
 Er is een 'disk-image' beschikbaar met de complete installatie van departure-board, waarbij de instellingen van de Epinal baan zijn opgenomen. Er zijn nog een paar aanpassingen nodig om de image ook op het thuis-netwerk te laten functioneren, zo heeft iedere RPi een eigen IP nummer nodig dat past binnen het netwerk en moet worden aangegeven waar de gedeelde map op de Windows machine staat. Ook de ini-files moeten worden aangepast met informatie over de eigen baan, dat is elders beschreven.
 
 ###Downloaden van image en wegschrijven naar Micro SD kaart
-Het imagebestand is hier te vinden:
+Het imagebestand is hier te vinden: [Klik](https://www.dropbox.com/s/gerc43zhqvi18mj/Jessie_Koploper_01_2GB.zip?dl=1)
 Na het downloaden van het image-bestand moet deze worden weggeschreven naar de Micro SD kaart. Er is een Micro SD kaart nodig met een minimale capaciteit van 2GB. Het wegschrijven van het image-bestand naar de Micro SD kaart kan met het programma Win32 Disk image, te vinden op [Sourceforge](https://sourceforge.net/projects/win32diskimager/). 
 * Start het programma
 * Selecteer het image-bestand dat je gedownload hebt
