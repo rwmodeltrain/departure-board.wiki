@@ -94,7 +94,7 @@ Ieder Routeinfoblokje heeft zijn eigen volgnummer, in dit geval `[Routeinfo5]`. 
 * `audiofile`: Het bestand dat wordt afgespeeld op het moment dat de trein binnen gaat komen bij type 'arrival', of als de trein vertrekt in het geval van het type `departure`. Dit kan een omroeperbestand zijn, maar kan ook bijvoorbeeld het geluid van een hoorn zijn in het geval van een goederentrein. Het audiobestand dient als OGG bestand te zijn opgenomen in de directory `audiofiles` (zie elders)
 * `station`: Het unieke nummer (ID) van het station waar dit bericht betrekking op heeft. In dit geval is dit station ID 1, dit is Epinal
 * `trainid`: Het unieke nummer van de trein die binnenkomt of vertrekt. De treinen zijn gedefinieerd in het bestand `Station.ini`, in het geval van het station Epinal gaat het dan om `Epinal.ini`
-* `rail`: Het spoornummer waar de trein op binnenkomt. Bij vertrek is dit '-', dan is een ruilnummer niet relevant.
+* `rail`: Het spoornummer waar de trein op binnenkomt. Bij vertrek is dit '-', dan is een spoornummer niet relevant.
 
 
 
@@ -114,9 +114,9 @@ traincount: 3
 adcount: 7
 activestation: Epinal
 ```
-`traincount`: Het aantal treinen dat binnen kan komen op het station, het maakt niet uit op welk spoor
-`adcount`: Het aantal advertenties dat op het vertrektijdenbord getoond wordt
-`active station`: Is waarschijnlijk overbodig (_needs revision_)
+* `traincount`: Het aantal treinen dat binnen kan komen op het station, het maakt niet uit op welk spoor
+* `adcount`: Het aantal advertenties dat op het vertrektijdenbord getoond wordt
+* `active station`: Is waarschijnlijk overbodig (_needs revision_)
 
 **Blok 2: `[Train]`**
 Iedere trein krijgt zijn eigen volgnummer in de naam van het blok. In het voorbeeld hieronder gaat het om `[Train1]`:
@@ -133,7 +133,7 @@ position = 6
 status = On the way
 ```
 * `inid`: Is een ID gelijk aan het volgnummer. Tijdens het ontwikkelen van departure-board bleek een uniek nummer nodig te zijn anders dan het id. Als bij `inid` hetzelfde nummer wordt opgenomen als bij het volgnummer van het blokje, komt het goed
-* `id`: Een uniek ID van de trein, wordt door alle stations gebruikt. Heeft een voorgeschiedenis, kan wellicht anders (_needs revision_)
+* `id`: Een uniek ID van de trein, wordt door _alle_ stations gebruikt.(_needs revision_)
 * `da`: is altijd 'D' voor Departure (vertrek) (_needs revision_)
 * `type`: Treintype, zoals opgenomen in `type` onder `[Traintype]` in het bestand `Trackinfo.ini`
 * `destination`: Bestemming van de trein zoals aangegeven moet worden op het vertrektijdenbord
@@ -153,7 +153,7 @@ filename = pepsi.jpg
 ```
 * `id`: Een uniek nummer voor de advertentie (voor dit station).
 * `type`: is `JPG` of `MP4`. Het gaat om de onderverdeling tussen plaatjes (JPG of PNG) en videobestanden (MPG). Tijdens het ontwikkelen bleek dat MP4 bestanden niet door `departure-board` kunnen worden afgespeeld en dat de video's moesten worden omgezet naar MPEG1 formaat. Zie daarvoor elders in de wiki. Uit historie is het nog steeds MP4 als type (_needs revision_)
-* `position`: De positie in de 'afspeellijst'. 
+* `position`: De positie in de 'afspeellijst'. Bepaalt de volgorde van afspelen.
 * `active`: is `True` of `False`, er is maar 1 advertentie op het station tegelijk `True`.
 * `filename`: Bestandsnaam van de reclame, bij type JPG kan dit een JPG of PNG bestand zijn, bij type MP4 moet het een MPG bestand zijn.
 
