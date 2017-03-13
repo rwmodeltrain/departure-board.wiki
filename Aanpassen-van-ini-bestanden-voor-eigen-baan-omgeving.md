@@ -16,7 +16,7 @@ Daarnaast is er één INI bestand per aanwezig station. Het bestand heeft exact 
 * `Remiremont.ini`
 * `Freize.ini`
 
-De opbouw van deze bestanden is steeds hetzelfde, in deze wiki wordt in het algemeen verwezen naar deze bestanden als `Station.ini`
+De opbouw van deze bestanden is steeds hetzelfde, in deze wiki wordt in het algemeen verwezen naar deze bestanden als `Station.ini`. Het wijzigen van de bestanden kan met een programma als Notepad++, deze gaat correct om met regeleinden. Voor de Mac kan bijvoorbeeld TextWrangler gebruikt worden. Beide programma's zijn gratis te downloaden.
 
 ###`Trackinfo.ini`
 
@@ -73,12 +73,38 @@ Ieder treintype krijgt zijn eigen blokje, net als bij de stations. Het blokje be
 
 
 **Blok 4: `[Routeinfo]`**
+In dit blok is de routeinformatie over de baan opgenomen. Ieder bericht van Koploper dat door `departure-board` moet worden geïnterpreteerd, is hier gedefinieerd. We maken onderscheid in berichten die zijn bedoeld voor treinen die arriveren en treinen die vertrekken. Een voorbeeld van een blokje voor een aankomstbericht:
 
-
+```
+[Routeinfo5]
+id: 5
+type: arrival
+name: Epinal -> Freize R5 S1
+koplopermessage: msg_r5_e->f_s1_a
+audiofile: audio_e-f_s1.ogg
+station: 1
+trainid: 5
+rail: 1
+```
+Ieder Routeinfoblokje heeft zijn eigen volgnummer, in dit geval `[Routeinfo5]`. Daarnaast:
+* `id`: Een uniek nummer voor het bericht, is gelijk aan het volgnummer
+* `type`: Aankomst (arrival) of Vertrek (departure)
+* `name`: Een naam voor het bericht, wordt verder niet gebruikt en is vooral ter herkenning. Het is raadzaam om een routenummer op te nemen en om welk spoor het gaat. In dit geval is het de trein die vanuit Epinal naar Freize gaat, het is koploperroute nr. 5 en hij komt binnen op spoor 1
+* `koplopermessage`: Het bericht uit het logbestand waarop `departure-board` moet reageren. Het bestaat altijd uit 17 tekens en wordt voorafgegaan door _msg_. Elders is aangegeven hoe dit bericht verder logisch op te bouwen.
+* `audiofile`: Het bestand dat wordt afgespeeld op het moment dat de trein binnen gaat komen bij type 'arrival', of als de trein vertrekt in het geval van het type `departure`. Dit kan een omroeperbestand zijn, maar kan ook bijvoorbeeld het geluid van een hoorn zijn in het geval van een goederentrein. Het audiobestand dient als OGG bestand te zijn opgenomen in de directory `audiofiles` (zie elders)
+* `station`: Het unieke nummer (ID) van het station waar dit bericht betrekking op heeft. In dit geval is dit station ID 1, dit is Epinal
+* `trainid`: Het unieke nummer van de trein die binnenkomt of vertrekt. De treinen zijn gedefinieerd in het bestand `Station.ini`, in het geval van het station Epinal gaat het dan om `Epinal.ini`
+* `rail`: Het spoornummer waar de trein op binnenkomt. Bij vertrek is dit '-', dan is een ruilnummer niet relevant.
 
 
 
 ###`Station.ini`
+Ieder station heeft zijn eigen INI bestand, de naam van het bestand is gelijk aan de naam van het station zoals opgenomen in `Trackinfo.ini`. De voorbeelden hieronder komen uit het bestand `Epinal.ini'. Het bestand bestaat uit 3 blokken:
+```
+[General]
+[Train]
+[Ad]
+```
 
 
 ## Lokatie 4: INI-Bestanden met applicatie-informatie (op RPi)
