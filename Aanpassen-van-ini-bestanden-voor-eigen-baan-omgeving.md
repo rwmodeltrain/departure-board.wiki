@@ -1,10 +1,10 @@
-# INI Bestanden
+# Applicatie- en INI-Bestanden
 
-Departure-board maakt gebruik van INI-bestanden om baan- en applicatieinformatie uit te lezen en op te slaan. De Baaninformatie bestaat uit stations- trein en advertentie informatie. De applicatieinformatie bestaat o.a. uit de lokaties van de verschillende directories. De INI-bestanden bevinden zich in de directories 2 en 4 (zie onderstaande figuur).
+Departure-board maakt gebruik van INI-bestanden om baan- en applicatieinformatie uit te lezen en op te slaan. De Baaninformatie bestaat uit stations- trein en advertentie informatie. De applicatieinformatie bestaat o.a. uit de lokaties van de verschillende directories. De bestanden bevinden zich in de directories 2 en 4 (zie onderstaande figuur).
 
 ![](https://raw.githubusercontent.com/rwmodeltrain/departure-board/master/wiki_images/departure-board_Technical.png)
 
-* Lokatie 2: INI bestanden met de baaninformatie 
+* Lokatie 2: Bestanden met de baaninformatie 
 * Lokatie 4: INI bestanden met informatie om de applicatie goed te laten functioneren 
 
 ## Lokatie 2: INI bestanden met baaninformatie (op PC)
@@ -23,7 +23,10 @@ De opbouw van deze bestanden is steeds hetzelfde, in deze wiki wordt in het alge
 ###`Station.ini`
 
 
-## Lokatie 4: INI bestanden met applicatie-informatie (op RPi)
+## Lokatie 4: Bestanden met applicatie-informatie (op RPi)
+
+###`train.sh`
+`Train.sh` is een zogenaamd Bash script dat wordt uitgevoerd bij het opstarten van de RPi. 
 
 ###`appinit.ini`
 
