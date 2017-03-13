@@ -21,6 +21,17 @@ Dit kan met behulp van een programma waarmee via FTP bestanden kunnen worden ove
 
 ###Installatie bestanden op Windows machine
 
-Maak een directory aan met de naam `appfiles` op de Windows machine, direct onder de share. Dit wordt dan `\\SHARE\appfiles\'. Kopieer alle bestanden uit de directory apppath op Github naar deze directory. 
+Maak een directory aan met de naam `appfiles` op de Windows machine, direct onder de share. Dit wordt dan `\\SHARE\appfiles\`. Kopieer het bestand uit de directory apppath op Github naar deze directory. Dit bestand heet
 
-Maak een directory aan met de naam `inifiles` op de Windows machine, direct onder de share. Dit wordt dan `\\SHARE\inifiles\`. Kopieer alle bestanden uit de directory inipath op Github naar deze directory.
+`departure-board.py`
+
+Maak vervolgens een directory aan met de naam `inifiles` op de Windows machine, direct onder de share. Dit wordt dan `\\SHARE\inifiles\`. Kopieer alle bestanden uit de directory inipath op Github naar deze directory. Dit zijn de volgende bestanden:
+
+```
+Epinal.ini
+Freize.ini
+Remiremont.ini	
+Trackinfo.ini
+kill_pi.txt
+reboot_pi.txt
+```
