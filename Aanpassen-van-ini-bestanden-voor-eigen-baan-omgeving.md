@@ -20,6 +20,64 @@ De opbouw van deze bestanden is steeds hetzelfde, in deze wiki wordt in het alge
 
 ###`Trackinfo.ini`
 
+Het `Trackinfo.ini` bestand bevat de basisinformatie over de modelspoorbaan, naast algemene informatie ook de namen van de stations, de treintypes en de route informatie (de berichten van Koploper). Het bestand is opgedeeld in 4 blokken
+```
+[General]
+[Station]
+[TrainType]
+[Routeinfo]
+```
+
+Hieronder een uitwerking van de verschillende blokken:
+
+**Blok 1: `[General]`**
+```
+[General]
+stationcount: 3
+routeinfocount: 50
+traintypecount: 4
+```
+
+* `stationcount`: Het aantal stations in gebruik
+* `traintypecount`: Het aantal verschillende soorten treinen, onderscheid wordt gemaakt vanwege het gebruik van verschillende logo's. In het geval van de Epinal-baan gaat het om het TGV logo en het TER logo.
+* `routeinfocount`: Het aantal verschillende berichten dat verwerkt moet worden door `departure-board`
+
+**Blok 2: `[Station]`**
+Blok 2 bevat de namen van de stations:
+```
+[Station1]
+id: 1
+name: Epinal
+```
+
+Ieder station heeft een volgnummer en een ID. Deze zijn meestal gelijk. Ieder station heeft zijn eigen 'blokje' in het mini-bestand, waarbij het blokje tussen blokhaken de tekst `Station` heeft staan plus een volgnummer. Dus bijvoorbeeld zoals bovenstaand, `[Station1]`. Geen spaties achter Station, gewoon doortypen.
+* `id`: Een uniek nummer (meestal gelijk aan het volgnummer)
+* `name`: De naam van het station. Wordt gebruikt op het vertrektijdenbord én om de stationsinformatie in te lezen. De stationsinformatie staat in een apart INI bestand en heeft de naam van het station + .INI. Dus in dit geval wordt dit `Epinal.ini`.
+
+
+
+**Blok 3: `[TrainType]`**
+Blok 3 bevat informatie over de verschillende treintypes, voor het gebruik van verschillende logo's:
+```
+[TrainType1]
+id: 1
+type: TER
+logofile: ter_klein.png
+logoxpos: 11
+```
+Ieder treintype krijgt zijn eigen blokje, net als bij de stations. Het blokje begint met `[TrainTypex]`, waarin x het volgnummer is.
+* `id`: Een uniek nummer voor het treintype
+* `type`: Een benaming voor het treintype
+* `logofile`: Het logo-bestand dat gebruikt wordt op het scherm. Dit is een heel klein bestand, veelal in PNG formaat zodat de achtergrond transparant blijft. De grootte van de gebruikte logo's op de Epinal-baan is ongeveer 19x9 pixels. Een hoogte groter dan 9 pixels zorgt voor verstoring. Het logbestand moet worden geplaatst in de map met logo's op de RPi (logopath).
+* `logoxpos`: Het logo moet gepositioneerd worden op de x-as van het scherm, per logo kan het nodig zijn dat een kleine aanpassing nodig is. Begin met een waarde van 7 en kijk of het logo naar links of naar rechts moet.
+
+
+**Blok 4: `[Routeinfo]`**
+
+
+
+
+
 ###`Station.ini`
 
 
@@ -33,7 +91,7 @@ Dit bestand ziet er in aanvang als volgt uit:
 
 ```
 [General]
-apppath = /mnt/koploper/Koploper/appfiles/
+apppath = /mnt/koploper/appfiles/
 appname = departure-board.py
 ```
 * `apppath`: Lokatie waar departure-board.py te vinden is. Als de Windows-share de naam Koploper heeft hoeft hier niets aan veranderd te worden. Heet de share anders, pas de regel dan aan.
@@ -45,12 +103,19 @@ appname = departure-board.py
 
 ```
 [General]
-inipath: /mnt/koploper/Koploper/inifiles/
+inipath: /mnt/koploper/inifiles/
 adpath: adfiles/
 audiopath: audiofiles/
 logopath: logofiles/
 currentstation: Epinal
 msgvolume: 5
 usetft: True
-shutdownall: False
 ```
+
+* `ini path`: De verwijzing naar de directory op de Windows PC waar de ini-bestanden staan. Als deze handleiding is gevolgd heet deze directory `inifiles` en is een aanpassing niet nodig.
+* `adpath`: De directory waar de JPG's en MPG bestanden te vinden zijn, benodigd voor de verschillende reclames.
+* `audiopath`: De directory waar de omroeperbestanden te vinden zijn, in OGG formaat.
+* `logopath`: De directory waar de logo's te vinden zijn die op het scherm gebruikt worden (op de Epinal baan zijn dit het SNCF logo, het TGV logo en het TER logo.
+* `currentstation`: De naam van het station dat bij het starten van de RPi zichtbaar wordt. De naam van het station moet bekend zijn in `Trackinfo.ini`.
+* `msgvolume`: Het volume voor de geluid- en mediabestanden. Minimaal 0, maximaal 100. Bij gebruik van speakers met versterker is de waarde 5 voldoende. Bij onversterkte speakers is het waarschijnlijk nodig deze waarde op 100 in te stellen.
+* `usetft`: Waarde `True` of `False`. Bij `True` wordt het TFT scherm gebruikt, bij `False` het scherm dat is aangesloten op de HDMI poort van de RPi.
