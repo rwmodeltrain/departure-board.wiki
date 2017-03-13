@@ -3,7 +3,7 @@
 Er is een 'disk-image' beschikbaar met de complete installatie van departure-board, waarbij de instellingen van de Epinal baan zijn opgenomen. Er zijn nog een paar aanpassingen nodig om de image ook op het thuis-netwerk te laten functioneren, zo heeft iedere RPi een eigen IP nummer nodig dat past binnen het netwerk en moet worden aangegeven waar de gedeelde map op de Windows machine staat. Ook de ini-files moeten worden aangepast met informatie over de eigen baan, dat is elders beschreven.
 
 ###Downloaden van image en wegschrijven naar Micro SD kaart
-Het imagebestand is hier te vinden: [Klik](https://www.dropbox.com/s/gerc43zhqvi18mj/Jessie_Koploper_01_2GB.zip?dl=1). Het werkt voor zover bekend alleen op een Raspberry B+.
+Het imagebestand is hier te vinden: [Klik](https://www.dropbox.com/s/3gys6f1t7bp6zqu/Jessie_Koploper_02_2GB.zip?dl=1). Het werkt voor zover bekend alleen op een Raspberry B+.
 
 Na het downloaden van het image-bestand moet deze worden weggeschreven naar de Micro SD kaart. Er is een Micro SD kaart nodig met een minimale capaciteit van 2GB. Het wegschrijven van het image-bestand naar de Micro SD kaart kan met het programma Win32 Disk image, te vinden op [Sourceforge](https://sourceforge.net/projects/win32diskimager/). 
 * Start het programma
@@ -89,5 +89,4 @@ Om de wijzigingen actief te maken dient de RPi opnieuw opgestart te worden. Zorg
 `sudo reboot`
 
 De RPi start opnieuw op, zal overschakelen naar het TFT scherm (als aangegeven), zal het volume op 96% zetten, koppelt de RPi met de share op de Windows machine en start vervolgens departure-board op. Bij het opstarten is ook een treinhoorn te horen, zodat duidelijk is dat het geluid werkt. Afsluiten van departure-board kan via de `0` op het numerieke toetsenbord, vervolgens wordt gevraagd wat te doen met de andere RPi's (kies `0` en druk `enter`) en of de applicatie moet worden afgesloten (kies `1` en druk `enter`).
-
 
