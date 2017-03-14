@@ -17,7 +17,6 @@ Deze Wiki bevat de volgende onderdelen:
 ### Introductie
 * [[Over departure-board|Over departure board]]: Wat kan het en wat is er nodig aan hardware
 * [[De technische oplossing]]
-* [[Gebruikershandleiding]]
 
 ### Windows PC en Koploper
 * [[Inregelen Koploper voor gebruik meldingen]] (vaste routes, logische acties, logging)
@@ -30,6 +29,9 @@ Deze Wiki bevat de volgende onderdelen:
 * [[Installatie van programma en mediabestanden]]
 * [[Koppeling maken met PC voor uitlezen Koploper]]
 * [[Aanpassen van ini bestanden voor eigen baan/omgeving]]
+
+### Gebruikershandleiding
+* [[Bediening]]
 * [[Gebruik van meerdere Pi’s voor meerdere stations]]
 
 
