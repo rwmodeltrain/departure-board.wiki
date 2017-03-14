@@ -18,7 +18,7 @@ Daarnaast is er één INI bestand per aanwezig station. Het bestand heeft exact 
 
 De opbouw van deze bestanden is steeds hetzelfde, in deze wiki wordt in het algemeen verwezen naar deze bestanden als `Station.ini`. Het wijzigen van de bestanden kan met een programma als Notepad++, deze gaat correct om met regeleinden. Voor de Mac kan bijvoorbeeld TextWrangler gebruikt worden. Beide programma's zijn gratis te downloaden.
 
-###`Trackinfo.ini`
+### `Trackinfo.ini`
 
 Het `Trackinfo.ini` bestand bevat de basisinformatie over de modelspoorbaan, naast algemene informatie ook de namen van de stations, de treintypes en de route informatie (de berichten van Koploper). Het bestand is opgedeeld in 4 blokken
 ```
@@ -101,7 +101,7 @@ Ieder Routeinfoblokje heeft zijn eigen volgnummer, in dit geval `[Routeinfo5]`. 
 
 
 
-###`Station.ini`
+### `Station.ini`
 Ieder station heeft zijn eigen INI bestand, de naam van het bestand is gelijk aan de naam van het station zoals opgenomen in `Trackinfo.ini`. De voorbeelden hieronder komen uit het bestand `Epinal.ini`. Het bestand bestaat uit 3 blokken:
 ```
 [General]
@@ -168,7 +168,7 @@ filename = pepsi.jpg
 
 De lokatie van de Windows share is opgenomen in `train.sh`, hierin wordt een virtuele koppeling gemaakt naar de Koploper PC. Op de pagina voor het installeren/aanpassen van de RPi is dit reeds besproken. Voor departure-board is deze share na opstarten bekend als `/mnt/koploper/`.
 
-###`appinit.ini`
+### `appinit.ini`
 
 Dit bestand ziet er in aanvang als volgt uit:
 
@@ -182,7 +182,7 @@ appname = departure-board.py
 
 
 
-###`departure-board.ini`
+### `departure-board.ini`
 
 ```
 [General]
