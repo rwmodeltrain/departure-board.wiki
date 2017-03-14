@@ -2,7 +2,7 @@
 
 Er is een 'disk-image' beschikbaar met de complete installatie van departure-board, waarbij de instellingen van de Epinal baan zijn opgenomen. Er zijn nog een paar aanpassingen nodig om de image ook op het thuis-netwerk te laten functioneren, zo heeft iedere RPi een eigen IP nummer nodig dat past binnen het netwerk en moet worden aangegeven waar de gedeelde map op de Windows machine staat. Ook de ini-files moeten worden aangepast met informatie over de eigen baan, dat is elders beschreven.
 
-###Downloaden van image en wegschrijven naar Micro SD kaart
+### Downloaden van image en wegschrijven naar Micro SD kaart
 Het imagebestand is hier te vinden: [Klik](https://www.dropbox.com/s/3gys6f1t7bp6zqu/Jessie_Koploper_02_2GB.zip?dl=1). Het werkt voor zover bekend alleen op een Raspberry B+.
 
 Na het downloaden van het image-bestand moet deze worden weggeschreven naar de Micro SD kaart. Er is een Micro SD kaart nodig met een minimale capaciteit van 2GB. Het wegschrijven van het image-bestand naar de Micro SD kaart kan met het programma Win32 Disk image, te vinden op [Sourceforge](https://sourceforge.net/projects/win32diskimager/). 
@@ -12,10 +12,10 @@ Na het downloaden van het image-bestand moet deze worden weggeschreven naar de M
 * Klik op 'Write' en wacht tot het image-bestand is weggeschreven
 * Sluit het programma en verwijder (veilig) de SD kaart
 
-###Aanpassen installatie
+### Aanpassen installatie
 Plaats de Micro SD kaart in de Raspberry PI B+, zonder dat deze op het netwerk is aangesloten. De installatie gaat er nog niet vanuit dat een TFT scherm is aangesloten, het zal opstarten via het op de HDMI-poort aangesloten scherm. Er wordt automatisch ingelogd met gebruiker 'pi' en wachtwoord 'raspberry'. Er zijn twee bestanden die aangepast moeten worden: `interfaces` en `trains.sh`. 
 
-###Aanpassen netwerkconfiguratie
+### Aanpassen netwerkconfiguratie
 In het bestand `interfaces` staat de netwerkconfiguratie van de RPi. Hierin staat een IP adres van de RPi, deze dient aangepast te worden naar de eigen netwerkomgeving. Om de RPi makkelijk bereikbaar te maken via bijvoorbeeld een terminal programma of een programma om bestanden van en naar de RPi te verplaatsen is het raadzaam om met een vast ip-adres te werken.
 
 Om het bestand `interfaces` aan te passen zijn sudo (administrator) rechten nodig, open het bestand met:
@@ -33,7 +33,7 @@ iface eth0 inet static
 Vervang `192.168.1.25` door een IP nummer dat past binnen de eigen netwerk-range. Pas zo nodig ook de gateway aan, dit is meestal het IP adres van de router. Gebruik CTRL-X en 'y' om het bestand op te slaan en de texteditor af te sluiten.
 
 
-###Aanpassen train.sh
+### Aanpassen train.sh
 Het script in het bestand `train.sh` wordt uitgevoerd op het moment dat de RPi wordt opgestart. Dit bestand staat in de home directory van de gebruiker 'pi', daar zijn we al mee ingelogd. Er zijn dan ook geen 'sudo' rechten nodig om het bestand aan te passen. Type in de console van de RPi:
 
 `nano train.sh`
@@ -83,7 +83,7 @@ Er wordt gecontroleerd of de huidige RPi de 'master' is, dat wil zeggen dat deze
 
 Gebruik CTRL-X en 'y' om het bestand op te slaan en de texteditor af te sluiten.
 
-###Herstart de Pi
+### Herstart de Pi
 Om de wijzigingen actief te maken dient de RPi opnieuw opgestart te worden. Zorg dat de Windows machine aan staat, sluit de RPi aan met een netwerkkabel en type in de console van de RPi:
 
 `sudo reboot`
