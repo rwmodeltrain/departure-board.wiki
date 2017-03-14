@@ -22,7 +22,19 @@ Wanneer `departure-board` is gestopt met gebruik van de `0`, is de command-line 
 Dit hoeft slechts éénmaal, de RPi onthoudt de laatst ingevoerde commando's. Als `departure-board` de volgende keer is afgesloten kan het laatst ingevoerde commando met de `8` op het toetsenbord (numlock niet aan) worden opgeroepen. Meestal volstaat dan éénmaal de `8` en een enter op het numerieke toetsenbord.
 
 ### Logbestanden
-
 Zeker in het begin kan er van alles mis gaan. Het opstarten van `departure-board` gebeurt in 2 fasen: Eerst wordt het programma `1.py` opgestart, daarna het programma `departure-board.py`. Als er een fout optreedt in `1.py`, wordt deze fout weggeschreven in het bestand `AppInitErrors.log`, te vinden op de RPi onder de directory `/home/pi/`. Als er iets mis gaat in `departure-board.py` dan worden fouten weggeschreven in het bestand `DevErrors.log`, ook te vinden in `/home/pi`. Iedere keer als `departure-board` wordt opgestart, worden de .log bestanden verwijderd. In 'DevErrors.log' wordt ook beperkt bijgehouden welke acties `departure-board` allemaal uitvoert.
 
+### Oplossen van fouten
+Waarschijnlijk treden fouten op omdat een bestand niet voldoet aan de verwachting van `departure-board`, zo kan een INI bestand foutief zijn aangepast of is `departure-board` op zoek naar een bestand dat niet bestaat. In het logbestand `DevErrors.log` is dit waarschijnlijk wel terug te vinden. Er zijn verschillende programma's die vanaf een standaard werkplek een tekstbestand op de RPi kunnen lezen, voor de Mac is dit bijvoorbeeld TextWrangler. Hiervoor moet ingelogd worden op de RPi, standaard is de inlognaam 'pi' en het wachtwoord 'raspberry'. 
+
+### Handmatig opstarten `departure-board`
+Het kan nodig zijn om `departure-board` handmatig op te starten, bijvoorbeeld na het oplossen van een foutmelding. De RPi kan dan opnieuw opgestart worden, daarmee wordt `departure-board` ook opnieuw opgestart - dit kost echter veel tijd. Opstarten van `departure-board` via de command-line:
+
+Op de _master_ RPi:
+
+`sudo python 1.py`
+
+Op de overige RPi's:
+
+`python 1.py`
 
