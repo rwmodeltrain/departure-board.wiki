@@ -12,7 +12,7 @@ Deze Wiki bevat de volgende onderdelen:
 
 
 ### Departure-board in gebruik
-* Departure-board in actie 
+* [[Departure-board in actie]] 
 
 ### Introductie
 * [[Over departure-board|Over departure board]]: Wat kan het en wat is er nodig aan hardware
