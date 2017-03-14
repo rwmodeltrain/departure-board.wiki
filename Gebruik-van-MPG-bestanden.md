@@ -1,6 +1,6 @@
 # MPEG 1 bestanden
 
-Pygame, als add-on voor Python, kan alleen MPEG1 bestanden verwerken. Het programma ffmpeg kan een videobestand converteren naar het juiste formaat. Downloaden van ffmpeg kan ![hier](https://ffmpeg.org/download.html).
+Pygame, als add-on voor Python, kan alleen MPEG1 bestanden verwerken. Het programma ffmpeg kan een videobestand converteren naar het juiste formaat. Downloaden van ffmpeg kan [hier](https://ffmpeg.org/download.html).
 
 Ffmpeg werkt voornamelijk vanaf de command-line, voor de Mac is de juiste instructie:
 
