@@ -12,6 +12,8 @@ Na het downloaden van het image-bestand moet deze worden weggeschreven naar de M
 * Klik op 'Write' en wacht tot het image-bestand is weggeschreven
 * Sluit het programma en verwijder (veilig) de SD kaart
 
+![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/Win32DiskImager.png)
+
 ### Aanpassen installatie
 Plaats de Micro SD kaart in de Raspberry PI B+, zonder dat deze op het netwerk is aangesloten. De installatie gaat er nog niet vanuit dat een TFT scherm is aangesloten, het zal opstarten via het op de HDMI-poort aangesloten scherm. Er wordt automatisch ingelogd met gebruiker 'pi' en wachtwoord 'raspberry'. Er zijn twee bestanden die aangepast moeten worden: `interfaces` en `trains.sh`. 
 
@@ -89,4 +91,3 @@ Om de wijzigingen actief te maken dient de RPi opnieuw opgestart te worden. Zorg
 `sudo reboot`
 
 De RPi start opnieuw op, zal overschakelen naar het TFT scherm (als aangegeven), zal het volume op 96% zetten, koppelt de RPi met de share op de Windows machine en start vervolgens departure-board op. Bij het opstarten is ook een treinhoorn te horen, zodat duidelijk is dat het geluid werkt. Afsluiten van departure-board kan via de `0` op het numerieke toetsenbord, vervolgens wordt gevraagd wat te doen met de andere RPi's (kies `0` en druk `enter`) en of de applicatie moet worden afgesloten (kies `1` en druk `enter`).
-
