@@ -1,4 +1,4 @@
-###Aanpassen train.sh
+### Aanpassen train.sh
 Het script in het bestand `train.sh` wordt uitgevoerd op het moment dat de RPi wordt opgestart. Dit bestand staat in de home directory van de gebruiker 'pi'. Type in de console van de RPi:
 
 `nano train.sh`
