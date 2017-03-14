@@ -38,7 +38,6 @@ Deze Wiki bevat de volgende onderdelen:
 ### Media
 * [[Gebruik van JPG bestand voor reclames]]
 * [[Gebruik van de audiobestanden]] (voor aankondigingen)
-* [[Gebruik van MPG bestanden]] (voor reclames)
 
 
 **TFT Scherm**
