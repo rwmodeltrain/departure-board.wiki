@@ -65,21 +65,22 @@ Een voorbeeld: Er is een TGV trein die 2 stations aandoet, Epinal en Remiremont.
 
 Op het station Epinal kan de trein binnenkomen op slechts één spoor, namelijk op spoor 1. Dit is zo ingesteld via de vaste route. Voor het station Epinal moeten er vervolgens 2 berichten worden gemaakt:
 
-`MSG_R4_E->M_S1_A`: Aankomst van de trein op spoor 1
+`MSG_R4_E->M_S1_A`: Aankomst van de trein op spoor 1 
+Voorwaarde: Treintype TGV rijdt van blok 23 naar blok 1
 
 `MSG_R4_E->M_S1_D`: Vertrek van de trein van spoor 1
+Voorwaarde: Treintype TGV rijdt van blok 1 naar blok 3
 
 De trein komt ook langs Remiremont. Hiervoor zijn 4 berichten nodig, want Remiremont heeft 2 sporen waar de TGV kan stoppen:
 
 `MSG_R4_R->M_S1_A`: Aankomst van de trein op spoor 1
+Voorwaarde: Treintype TGV rijdt van blok 26 naar blok 28 en heeft blok 29 gereserveerd (spoor 1)
 
 `MSG_R4_R->M_S1_D`: Vertrek van de trein van spoor 1
+Voorwaarde: Treintype TGV rijdt van blok 29 naar blok 44
 
 `MSG_R4_R->M_S2_A`: Aankomst van de trein op spoor 2
+Voorwaarde: Treintype TGV rijdt van blok 26 naar blok 28 en heeft blok 30 gereserveerd (spoor 2)
 
 `MSG_R4_R->M_S2_D`: Vertrek van de trein van spoor 2
-
-
-
-
-![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/Win32DiskImager.png)
+Voorwaarde: Treintype TGV rijdt van blok 29 naar blok 44
