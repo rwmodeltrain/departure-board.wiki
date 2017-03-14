@@ -19,7 +19,7 @@ Deze Wiki bevat de volgende onderdelen:
 * [[De technische oplossing]]
 
 ### Windows PC en Koploper
-* [[Inregelen Koploper voor gebruik meldingen]] (vaste routes, logische acties, logging)
+* [[Inregelen Koploper voor gebruik meldingen]] (logging, Speciale acties en Logische acties)
 * [[Windows share aanmaken]]
 
 
