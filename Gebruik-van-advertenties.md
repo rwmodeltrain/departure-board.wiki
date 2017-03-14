@@ -1,4 +1,4 @@
-# Beeldreclames
+# Advertenties
 
 Het vertrektijdenbord werkt als reclamebord als er geen activiteit is op het station, dwz dat er geen treinen verwacht worden en geen treinen op de sporen aanwezig zijn. Als er ongeveer 3-5 seconden geen activiteit is schakelt `departure-board` om naar de reclamemodus. 
 
