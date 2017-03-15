@@ -84,3 +84,41 @@ Voorwaarde: Treintype TGV rijdt van blok 26 naar blok 28 en heeft blok 30 gerese
 
 `MSG_R4_R->M_S2_D`: Vertrek van de trein van spoor 2
 Voorwaarde: Treintype TGV rijdt van blok 29 naar blok 44
+
+### Voorbeeld logbestand
+Hieronder een gedeelte uit een logbestand, als voorbeeld. Er zijn een aantal regels tussenuitgeknipt voor de leesbaarheid:
+
+```
+31	127516	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+32	128531	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+33	129547	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+34	130563	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+35	131578	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+36	132563	(h): Geluid: 0.wav: Speciale actie: msg_r4_r->m_s2_a
+37	132594	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+38	133610	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+39	134625	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+40	135641	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+41	135750	(h): Geluid: 0.wav: Speciale actie: msg_r3_e->f_s1_d
+42	136656	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+43	137672	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+44	138688	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+45	139703	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+46	140719	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+47	141735	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+48	142750	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+49	143766	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+50	144781	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+51	145797	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+52	146813	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+94	188453	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+95	189469	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+96	190485	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+97	191047	(h): Geluid: 0.wav: Speciale actie: msg_r2_e->m_s2_a
+98	191500	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+99	192516	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+100	193531	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+101	194547	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+102	195563	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+103	196578	(h): Geluid: 0.wav: Speciale actie: iedere seconde een geluid
+```
