@@ -5,7 +5,11 @@ Departure-board is geschreven voor Python op een Raspberry PI B+. Het gaat ervan
 
 ![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/VoorkantEpinal_4.jpg?raw=true)
 
-Als een trein vertrekt is dit ook duidelijk zichtbaar via scrollende tekst. De vertrekkende trein wordt vervolgens weer onderaan de lijst geplaatst. Aankomst en vertrek kan ook worden ondersteund via audio, in de huidige implementatie worden audiobestanden met het geluid van een omroeper gebruikt bij aankomst (passend bij de betreffende trein), bij vertrek klinkt de hoorn van de trein. Er is rekening gehouden met aankomst- en vertrekinformatie van 6 treinen, als met meer treinen wordt gewerkt is waarschijnlijk een aanpassing in de lay-out nodig.
+Als een trein vertrekt is dit ook duidelijk zichtbaar via scrollende tekst. De vertrekkende trein wordt vervolgens weer onderaan de lijst geplaatst. Aankomst en vertrek kan ook worden ondersteund via audio, in de huidige implementatie worden audiobestanden met het geluid van een omroeper gebruikt bij aankomst (passend bij de betreffende trein), bij vertrek klinkt de hoorn van de trein. 
+
+![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/EpinalScreenShot.jpg?raw=true)
+
+Er is rekening gehouden met aankomst- en vertrekinformatie van 6 treinen, als met meer treinen wordt gewerkt is waarschijnlijk een aanpassing in de lay-out nodig.
 
 Departure board kan gebruikt worden voor meerdere stations op de baan, voor ieder station is dan een aparte RPi nodig. Er zit software-technisch geen limiet aan het aantal te gebruiken RPi's. Het is overigens ook mogelijk om slechts 1 RPi te gebruiken en daar afwisselend stationsinformatie van verschillende stations te laten zien. Het is ook mogelijk om de informatie op een HDMI scherm te laten zien, mocht een TFT scherm nog niet beschikbaar zijn.
 
