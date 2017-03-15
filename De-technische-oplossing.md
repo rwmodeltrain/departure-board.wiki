@@ -1,11 +1,11 @@
 # Technische oplossing
 
-Koploper draait op de Windows PC en schrijft continue (iedere seconde) via zogenaamde speciale acties informatie weg in een logfile in een lokale directory, deze directory is lees- en schrijfbaar voor de RPi (via een Windows Share). De RPi scant dit logbestand voortdurend op wijzigingen. Als de wijzigingen interessant zijn voor departure-board, zal de software een actie uitvoeren. Een wijziging is interessant als de laatste 16 tekens van het bericht beginnen met 'msg'. Voor meer informatie hierover, zie ....
+Koploper draait op de Windows PC en schrijft continue (iedere seconde) via zogenaamde speciale acties informatie weg in een logfile in een lokale directory, deze directory is lees- en schrijfbaar voor de RPi (via een Windows Share). De RPi scant dit logbestand voortdurend op wijzigingen. Als de wijzigingen interessant zijn voor departure-board, zal de software een actie uitvoeren. Een wijziging is interessant als de laatste 16 tekens van het bericht beginnen met 'msg'. Voor meer informatie hierover, Zie daarvoor [deze pagina](https://github.com/rwmodeltrain/departure-board/wiki/Inregelen-Koploper-voor-gebruik-meldingen).
 
 ### Bestandslocaties en rechten
 ![](https://raw.githubusercontent.com/rwmodeltrain/departure-board/master/wiki_images/departure-board_Technical.png)
 
-Departure-board maakt gebruik van bovenstaande directories, de namen van de directories zijn variabel en zijn opgenomen in een INI-bestand. Zie daarvoor [deze pagina](https://github.com/rwmodeltrain/departure-board/wiki/Inregelen-Koploper-voor-gebruik-meldingen).
+Departure-board maakt gebruik van bovenstaande directories, de namen van de directories zijn variabel en zijn opgenomen in een INI-bestand. 
 
 1. Directory waar Koploper het logbestand wegschrijft. De RPi heeft leesrechten op deze directory en controleert het laatste logbestand continue op wijzigingen.
 2. Directory waar de informatie over de modelbaan is opgenomen, denk aan stations, treinen en advertenties. De informatie is opgeslagen in INI-bestanden, waar de RPi uit leest. Bij het afsluiten van departure-board schrijft de 'master' RPi ook de laatste treininformatie (welke trein staat waar) op in één van de INI-bestanden.
