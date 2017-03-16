@@ -12,6 +12,8 @@ Iedere keer als Koploper de communicatielogging start wordt een nieuw logbestand
 ### Instellen baansituatie
 Bij het voor de eerste keer opstarten zal de stationsinformatie nog niet kloppen. Er zullen treinen op stations staan, terwijl dit bij de stations nog niet zichtbaar is. Of er staan op `departure-board` treinen op stations die er in werkelijkheid helemaal niet staan. De RPi met het toetsenbord kan worden gebruikt om de huidige situatie aan te passen. Met de `*` toets kan worden gewisseld van station, wanneer er meerdere stations zijn. Vervolgens kan met de numerieke toetsen `1-6` een aanpassing worden gedaan op het scherm. Als bijvoorbeeld de `5` wordt ingedrukt, zal de 5e trein in het rijtje aankomen op het station - het zal naar boven schuiven. Ook kan gesimuleerd worden dat een trein vertrekt van het station. `Departure-board` werkt nu met maximaal 2 sporen, als de `1` op het numerieke toetsenbord wordt gebruikt zal de eerste trein in de rij vertrekken of aankomen en wanneer de `2` wordt gekozen zal de tweede trein vertrekken of aankomen. Zo kan voor ieder station de huidige situatie ingesteld worden. Bij het afsluiten van het programma met de `0` op het numerieke toetsenbord wordt de baansituatie ook opgeslagen (en is dan ook beschikbaar voor evt. andere RPi's).
 
+![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/NumeriekToetsenbordMontage.jpg?raw=true)
+
 ### Toetsen 
 De volgende toetsen op het numerieke gedeelte van het toetsenbord hebben een functie:
 * `1-6`: Instellen van de baansituatie. Laat een trein arriveren `1-6` of vertrekken `1-2`.
