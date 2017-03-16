@@ -1,6 +1,12 @@
 # Behuizing
 
-Voor spoor N is een 'vinerie' (wijnhuis) ontworpen en geprint met een 3D printer, hierover later meer. Hieronder de installatie van het TFT scherm in het huis:
+Voor spoor N is een 'vinerie' (wijnhuis) ontworpen en geprint met een 3D printer.
+
+![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/DepartureBoard3D.jpeg?raw=true)
+
+![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/UltimakerDepartureBoard_1.jpg?raw=true)
+
+Hieronder de installatie van het TFT scherm in het huis:
 
 ![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/AchterkantEpinal_1.jpg?raw=true)
 De jumper draadjes worden door de behuizing geleid
@@ -18,4 +24,7 @@ Positionering van het scherm en de speaker
 Het TFT scherm in werking
 
 ![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/Montage_onder_tafel.jpg?raw=true) 
-Montage van de RPi onder de tafel
+Montage van RPi 1 onder de tafel (Gare Epinal)
+
+![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/Pi2Montage.jpg?raw=true)
+Montage van RPi 2 onder de tafel (Gare Remiremont)
