@@ -2,8 +2,7 @@
 
 Voor spoor N is een 'vinerie' (wijnhuis) ontworpen en geprint met een 3D printer.
 
-![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/DepartureBoard3D.jpeg?raw=true)
-
+![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/DepartureBoard3D_300x300.jpg?raw=true)
 ![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/UltimakerDepartureBoard_1.jpg?raw=true)
 
 Hieronder de installatie van het TFT scherm in het huis:
