@@ -46,3 +46,4 @@ Deze Wiki bevat de volgende onderdelen:
 * [[Behuizing voor TFT scherm]] (N-spoor)
 * [[Aanpassing TFT scherm voor gebruik in behuizing]]
 * [[Aansluiten TFT scherm op RPi]]
+* [[Wat te doen bij vreemde pixels langs de randen van het scherm]]
