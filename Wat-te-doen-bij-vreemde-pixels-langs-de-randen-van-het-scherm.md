@@ -72,7 +72,7 @@ Als het goed is ziet het scherm er dan beter uit:
 
 Als deze modificatie nodig is dan is het ook nodig om de volgende regel te gebruiken in train.sh:
 
-`sudo modprobe fbtft_device name=adafruit18_green rotate=270`
+`sudo modprobe fbtft_device name=adafruit18_green rotate=270 fps=30 speed=26000000`
 
 
 
