@@ -193,6 +193,8 @@ logopath: logofiles/
 currentstation: Epinal
 msgvolume: 5
 usetft: True
+useRpi: True
+enableAds: True
 ```
 
 * `ini path`: De verwijzing naar de directory op de Windows PC waar de ini-bestanden staan. Als deze handleiding is gevolgd heet deze directory `inifiles` en is een aanpassing niet nodig.
@@ -202,3 +204,5 @@ usetft: True
 * `currentstation`: De naam van het station dat bij het starten van de RPi zichtbaar wordt. De naam van het station moet bekend zijn in `Trackinfo.ini`.
 * `msgvolume`: Het volume voor de geluid- en mediabestanden. Minimaal 0, maximaal 100. Bij gebruik van speakers met versterker is de waarde 5 voldoende. Bij onversterkte speakers is het waarschijnlijk nodig deze waarde op 100 in te stellen.
 * `usetft`: Waarde `True` of `False`. Bij `True` wordt het TFT scherm gebruikt, bij `False` het scherm dat is aangesloten op de HDMI poort van de RPi.
+* `useRpi`: Waarde `True`of `False`. `Departure-board` is ook te gebruiken zonder RPi en TFT scherm, bijvoorbeeld op Ubuntu. Kijk [hier](https://github.com/rwmodeltrain/departure-board/wiki/Installatie) voor meer informatie.
+* `enableAds`: Waarde `True` of `False`. Bij `True` worden advertenties getoond, bij `False` blijft de stationsinformatie altijd zichtbaar, ook als er geen activiteit op het station is.
