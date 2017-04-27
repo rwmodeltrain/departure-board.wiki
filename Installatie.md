@@ -17,7 +17,7 @@ sudo apt-get install python.pygame
 
 ### Koppeling met de koploper PC
 
-Net als bij de RPi moet een koppeling gemaakt worden naar de share van de Windows-PC waarop Koploper zich bevindt. Maak daarvoor eerst een mount-point aan op Ubuntu en koppel de Windows Share. 
+Net als bij de RPi moet een koppeling gemaakt worden naar de share van de Windows-PC waarop Koploper zich bevindt. Maak daarvoor eerst een mount-point aan op Ubuntu en koppel de Windows Share. Iedere keer als de Ubuntu machine opnieuw wordt opgestart zal deze mount opnieuw gemaakt moeten worden. Uiteraard is dit te automatiseren...
 
 ```
 sudo mkdir /mnt/koploper
