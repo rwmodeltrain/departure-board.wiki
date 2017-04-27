@@ -47,3 +47,6 @@ Deze Wiki bevat de volgende onderdelen:
 * [[Aanpassing TFT scherm voor gebruik in behuizing]]
 * [[Aansluiten TFT scherm op RPi]]
 * [[Wat te doen bij vreemde pixels langs de randen van het scherm]]
+
+**Gebruik zonder RPi en TFT scherm**
+* [[Installatie]]
