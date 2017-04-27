@@ -42,11 +42,11 @@ Deze Wiki bevat de volgende onderdelen:
 * [[Gebruik van de audiobestanden]] (voor aankondigingen)
 
 
-**TFT Scherm**
+### TFT Scherm
 * [[Behuizing voor TFT scherm]] (N-spoor)
 * [[Aanpassing TFT scherm voor gebruik in behuizing]]
 * [[Aansluiten TFT scherm op RPi]]
 * [[Wat te doen bij vreemde pixels langs de randen van het scherm]]
 
-**Gebruik zonder RPi en TFT scherm**
+### Gebruik zonder RPi en TFT scherm
 * [[Installatie]] voor gebruik op Ubuntu
