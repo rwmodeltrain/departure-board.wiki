@@ -4,7 +4,7 @@ Richard
 
 ***
 
-Welkom bij de Wiki-pagina's van departure-board. Departure-board is een oplossing van hardware en software, bedoeld om een vertrektijdenbord te gebruiken bij een modelspoorbaan. Het werkt in combinatie met een Raspberry Pi, een mini TFT scherm (160x128 pixels) aangesloten op de GPIO poort en [Koploper](http://members.ziggo.nl/pahasoft/) van Paul Haagsma. Departure-board is geschreven voor Python 2.7, de laatste versie van de code is hier op GitHub te vinden. 
+Welkom bij de Wiki-pagina's van departure-board. Departure-board is een oplossing van hardware en software, bedoeld om een vertrektijdenbord te gebruiken bij een modelspoorbaan. Het werkt in combinatie met een Raspberry Pi, een mini TFT scherm (160x128 pixels) aangesloten op de GPIO poort en [Koploper](http://members.ziggo.nl/pahasoft/) van Paul Haagsma. Departure-board is geschreven voor Python 2.7, de laatste versie van de code is hier op GitHub te vinden. Het is sinds kort ook mogelijk om `departure-board` te gebruiken op Ubuntu zonder RPi en TFT scherm.
 
 ![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/VoorkantEpinal_3.jpg?raw=true)
 
