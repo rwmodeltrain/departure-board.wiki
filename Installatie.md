@@ -4,6 +4,8 @@
 
 Het is mogelijk om `departure-board` te gebruiken zonder Raspberry en TFT scherm. Wel is een PC met Linux nodig, in deze Wiki gaan we uit van Ubuntu 14.4. 
 
+![](https://github.com/rwmodeltrain/departure-board/blob/master/wiki_images/TripleStations.jpeg?raw=true)
+
 ## Inrichten Ubuntu
 
 Gewerkt kan worden met een standaard installatie van Ubuntu, hierop is Python al geïnstalleerd (volgens laatste informatie, graag bericht als dit niet zo is). Installatie van pygame is wel nodig. Open een terminal venster en installeer pygame via:
@@ -22,6 +24,8 @@ sudo mkdir /mnt/koploper
 sudo mount //192.168.1.61/Data /mnt/koploper -o username=username,password=password
 ```
 Klik [hier](https://github.com/rwmodeltrain/departure-board/wiki/Windows-share-aanmaken) voor informatie over het aanmaken van de Windows share op de koploper PC.
+
+### Installatie van programma- en mediabestanden
 
 De installatie van de bestanden nodig voor `departure-board` is vrijwel gelijk aan het installeren van de bestanden op de RPi, alleen het bestand train.sh wordt niet gebruikt. Omdat Ubuntu een grafische interface heeft kunnen de bestanden met bestandsbeheer worden gekopieerd. Informatie over de te kopiëren bestanden, klik [hier](https://github.com/rwmodeltrain/departure-board/wiki/Installatie-van-programma-en-mediabestanden).
 
