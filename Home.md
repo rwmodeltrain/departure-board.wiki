@@ -49,4 +49,4 @@ Deze Wiki bevat de volgende onderdelen:
 * [[Wat te doen bij vreemde pixels langs de randen van het scherm]]
 
 **Gebruik zonder RPi en TFT scherm**
-* [[Installatie]]
+* [[Installatie]] voor gebruik op Ubuntu
