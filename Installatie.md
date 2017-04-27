@@ -25,5 +25,24 @@ Klik [hier](https://github.com/rwmodeltrain/departure-board/wiki/Windows-share-a
 
 De installatie van de bestanden nodig voor `departure-board` is vrijwel gelijk aan het installeren van de bestanden op de RPi, alleen het bestand train.sh wordt niet gebruikt. Omdat Ubuntu een grafische interface heeft kunnen de bestanden met bestandsbeheer worden gekopieerd. Informatie over de te kopiëren bestanden, klik [hier](https://github.com/rwmodeltrain/departure-board/wiki/Installatie-van-programma-en-mediabestanden).
 
+### Aanpassingen INI-bestanden
 
+Voor het aanpassen kunnen de stappen gevolgd worden bij de RPi installatie (klik [hier](https://github.com/rwmodeltrain/departure-board/wiki/Aanpassen-van-ini-bestanden-voor-eigen-baan-omgeving)). Er is wel een speciale instelling nodig in `departure-board.ini`:
+
+```
+usetft: False
+useRpi: False
+```
+
+### Starten van `departure-board`
+
+Open een terminal scherm en type:
+```
+sudo python 1.py
+```
+Als meerdere instanties van `departure-board` nodig zijn (bij meerdere stations), start deze dan op met 
+```
+python 1.py
+```
+Het programma dat voorafgegaan met `sudo` wordt opgestart heeft rechten om de baaninformatie bij afsluiten ook op te slaan (de 'master').  Kies bij het afsluiten (de `0` op het numerieke toetsenbord) voor `0` (niets doen met andere RPi's) en sluit het programma af. De baaninformatie wordt dan opgeslagen. De andere instanties van `departure-board` kunnen gewoon afgesloten worden door het venster te sluiten.
 
